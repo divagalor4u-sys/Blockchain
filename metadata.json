@@ -1,0 +1,8 @@
+{
+  "name": "Remix Blockchain Explorer",
+  "description": "Interactive blockchain visualizer, proof-of-work miner, SHA-256 hash calculator, p2p ledger, and smart contract simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
